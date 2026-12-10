@@ -1,0 +1,136 @@
+#box{
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    background: green;
+    border-radius: 50%;
+    /* animation-name: changeColoer; */
+    animation-name: rotation;
+    animation-duration: 5s;
+    position: relative;
+    animation-iteration-count: infinite;
+    
+}
+
+#box2{
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    background: green;
+    border-radius: 50%;
+    /* animation-name: changeColoer; */
+    animation-name: rotation;
+    animation-duration: 5s;
+    position: relative;
+    animation-iteration-count: infinite;
+}
+
+#box3{
+    height: 200px;
+    width: 200px;
+    border: 1px solid black;
+    background: green;
+    border-radius: 50%;
+    /* animation-name: changeColoer; */
+    animation-name: rotation3;
+    animation-duration: 5s;
+    position: relative;
+    animation-iteration-count: infinite;
+}
+
+@keyframes changeColoer{
+    /* from{
+        background-color: red;
+    }
+    to{
+        background-color: green;
+    } */
+
+}
+
+
+@keyframes rotation{
+  0%{
+    top: 0px;
+    left: 0px;
+    background-color: aqua;
+
+  }
+  25%{
+    top: 0px;
+    left: 500px;
+    background-color: blueviolet;
+  }
+  50%{
+    top: 500px;
+    left: 500px;
+    background-color: brown;
+  }
+  75%{
+    top: 500px;
+    left: 0px;
+    background-color: burlywood;
+  }
+  100%{  
+    top: 0px;
+    left: 0px;
+  }
+}
+
+
+
+@keyframes rotation3{
+  0%{
+    top: 0px;
+    left: 0px;
+    background-color: aqua;
+
+  }
+  25%{
+    top: 0px;
+    left: 500px;
+    background-color: blueviolet;
+  }
+  50%{
+    top: 500px;
+    left: 500px;
+    background-color: brown;
+  }
+  75%{
+    top: 500px;
+    left: 0px;
+    background-color: burlywood;
+  }
+  100%{  
+    top: 0px;
+    left: 0px;
+  }
+}
+
+@keyframes rotation1{
+  0%{
+    top: 0px;
+    left: 0px;
+    background-color: aqua;
+
+  }
+  25%{
+    top: 0px;
+    left: 500px;
+    background-color: blueviolet;
+  }
+  50%{
+    top: 500px;
+    left: 500px;
+    background-color: brown;
+  }
+  75%{
+    top: 500px;
+    left: 0px;
+    background-color: burlywood;
+  }
+  100%{  
+    top: 0px;
+    left: 0px;
+  }
+}

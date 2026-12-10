@@ -1,0 +1,26 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+#navbar{
+    display: flex;
+    justify-content: space-between;
+    background-color: brown;
+    height: 5vh;
+    
+}
+
+#btns
+{
+    text-decoration: none;
+}
+#grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    height: 90vh;
+}
+
+.card{
+    border: 2px solid black;
+}

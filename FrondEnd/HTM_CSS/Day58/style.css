@@ -1,0 +1,35 @@
+
+#outer{
+    background: red;
+    width: 500px;
+    height: 500px;
+}
+#mid{
+    background: yellow;
+    width: 50%;
+    height: 50%;
+}
+
+#inner{
+    background: green;
+    width: 50%;
+    height: 50%;
+}
+
+#one{
+
+    font-size: 40px;
+}
+#two{
+    font-size: 2em;
+}
+#three{
+    font-size: 2em;
+}
+
+.box{
+    border: 1px solid black;
+    height: 200px;
+    width: 200px;
+    display: inline-block;
+}

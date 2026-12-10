@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    background: pink;
+}
+
+:root{
+    --my-border:2px solid black;
+}
+
+header{
+    border: var(--my-border);
+    height: 10vh;
+    
+}
+
+footer{
+    border: var(--my-border);
+    height: 10vh;
+}
+
+#main{
+    border: var(--my-border);
+    width: 70vw;
+    height: 78vh;
+}
+
+#ad{
+    border: var(--my-border);
+    width: 30vw;
+}
+
+#body{
+    display: flex;
+}

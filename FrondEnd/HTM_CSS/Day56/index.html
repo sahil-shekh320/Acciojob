@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form method="post" action=" https://httpdump.app/dumps/b30ef6a4-4c1a-4ecd-a50a-ac57035c5070">
+        <div>
+            <label for="un">Name
+            </label>
+            <input name="username" placeholder="Name" id="un" type="text">
+        </div>
+        <div>
+            <label for="age">Age
+            </label>
+            <input name="age" placeholder="Age" id="age" type="number">
+        </div>
+        <div>
+            <label for="email">Email
+            </label>
+            <input name="email" placeholder="Email" id="email" type="email">
+        </div>
+
+        <div>
+            <p>Gender:</p>
+            <div>
+                <label for="male">male</label>
+                <input value="male" name="gender" id="male" type="radio">
+            </div>
+            <div>
+                <label for="female">female</label>
+                <input value="female" name="gender" id="female" type="radio">
+            </div>
+            <div>
+                <label for="other">other</label>
+                <input value="other" name="gender" id="other" type="radio">
+            </div>
+        </div>
+
+        <div>
+            <select name="city" id="" required>
+                <option disabled selected value="">choos</option>
+                <option value="del">delhi</option>
+                <option value="pu">pune</option>
+                <option value="mum">mumbai</option>
+            </select>
+        </div>
+
+        <button type="submit">Submit</button>
+        <button type="reset"> Reset</button>
+
+
+        <div>
+            <label for="cou">Course</label>
+            <input placeholder="course" list="mylist" type="text" id="cou">
+        </div>
+
+        <datalist id="mylist">
+            <option value="mern">MErn</option>
+            <option value="da">DA</option>
+            <option value="JAVA">java</option>
+            <option value="Py">py</option>
+        </datalist>
+    </form>
+
+
+
+</body>
+
+</html>
